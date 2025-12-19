@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (large)
+data/raw/
+data/interim/*.parquet
+data/processed/*.parquet
+data/processed/*.npz
+data/processed/*.npy
+data/interim/*.csv
+data/interim/*.xlsx
+
+# Model files
+outputs/models/*.joblib
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Reports (binary drafts)
+reports/~$*.docx
+reports/*.docx

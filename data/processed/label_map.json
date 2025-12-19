@@ -1,0 +1,8 @@
+{
+  "BUY_INTENT": 0,
+  "PRICE_INQUIRY": 1,
+  "COMPARISON": 2,
+  "SKEPTICISM": 3,
+  "HYPE_SOCIAL": 4,
+  "OTHER": 5
+}

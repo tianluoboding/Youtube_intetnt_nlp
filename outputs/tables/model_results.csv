@@ -1,0 +1,4 @@
+Model,Train_Accuracy,Test_Accuracy,Test_Macro_F1
+TF-IDF + LogReg,0.9175,0.62,0.6122238608245089
+MiniLM + LogReg,0.82125,0.63,0.6199975837953207
+Stacked (TF-IDF + MiniLM),1.0,0.685,0.6743608594874417

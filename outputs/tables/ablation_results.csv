@@ -1,0 +1,6 @@
+Method,Features,Balancing,Train_Acc,Test_Acc,Test_F1
+Stacked (Baseline),TF-IDF + MiniLM,None (undersampled),1.0,0.685,0.6743608594874417
+Stacked + Class Weights,TF-IDF + MiniLM,Class Weights,1.0,0.685,0.6743608594874417
+Stacked + SMOTE,TF-IDF + MiniLM,SMOTE,1.0,0.685,0.6743608594874417
+MiniLM Only,MiniLM,None,1.0,0.54,0.5403548668902768
+TF-IDF Only,TF-IDF,None,0.98875,0.51,0.49535546729335056
